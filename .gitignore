@@ -1,0 +1,4 @@
+scans/
+__pycache__/
+*.pyc
+.env
