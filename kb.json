@@ -1,0 +1,138 @@
+{
+  "cves": {
+    "CVE-2017-0143": {
+      "titulo": "MS17-010 (EternalBlue) - SMBv1 ejecución remota de código",
+      "solucion": [
+        "Instalar el parche de seguridad MS17-010 (KB4012598 para Windows Server 2008).",
+        "Deshabilitar SMBv1 (Panel de control > Características, o 'Set-SmbServerConfiguration -EnableSMB1Protocol $false').",
+        "Bloquear el puerto 445/TCP en el firewall perimetral.",
+        "Migrar a un sistema operativo con soporte vigente."
+      ]
+    },
+    "CVE-2017-0144": {"alias": "CVE-2017-0143"},
+    "CVE-2017-0145": {"alias": "CVE-2017-0143"},
+    "CVE-2017-0146": {"alias": "CVE-2017-0143"},
+    "CVE-2017-0147": {"alias": "CVE-2017-0143"},
+    "CVE-2017-0148": {"alias": "CVE-2017-0143"},
+    "CVE-2008-4250": {
+      "titulo": "MS08-067 - Vulnerabilidad en el servicio Server (NetAPI)",
+      "solucion": [
+        "Instalar el parche MS08-067 (KB958644).",
+        "Bloquear los puertos 139 y 445 desde redes no confiables.",
+        "Migrar a un sistema operativo con soporte vigente."
+      ]
+    },
+    "CVE-2012-0002": {
+      "titulo": "MS12-020 - Vulnerabilidad en Escritorio Remoto (RDP)",
+      "solucion": [
+        "Instalar el parche MS12-020.",
+        "Habilitar Network Level Authentication (NLA) en RDP.",
+        "Restringir el puerto 3389 por firewall o exponerlo solo mediante VPN."
+      ]
+    },
+    "CVE-2012-0152": {"alias": "CVE-2012-0002"},
+    "CVE-2014-0160": {
+      "titulo": "Heartbleed - fuga de memoria en OpenSSL",
+      "solucion": [
+        "Actualizar OpenSSL a una versión corregida (1.0.1g o superior).",
+        "Reiniciar los servicios que usen OpenSSL.",
+        "Revocar y reemitir certificados y cambiar contraseñas potencialmente expuestas."
+      ]
+    },
+    "CVE-2014-3566": {
+      "titulo": "POODLE - SSLv3 inseguro",
+      "solucion": [
+        "Deshabilitar SSLv3 en el servidor.",
+        "Usar únicamente TLS 1.2 o superior."
+      ]
+    },
+    "CVE-2011-3192": {
+      "titulo": "Apache Range header DoS",
+      "solucion": [
+        "Actualizar Apache HTTP Server a una versión corregida.",
+        "Limitar el tamaño y número de rangos aceptados mediante configuración."
+      ]
+    }
+  },
+  "scripts": {
+    "smb-vuln-ms17-010": {
+      "titulo": "SMBv1 vulnerable a MS17-010",
+      "solucion": [
+        "Instalar el parche MS17-010 y deshabilitar SMBv1.",
+        "Bloquear el puerto 445/TCP en el firewall."
+      ]
+    },
+    "smb-vuln-ms08-067": {
+      "titulo": "Vulnerable a MS08-067",
+      "solucion": [
+        "Instalar el parche MS08-067 (KB958644).",
+        "Restringir los puertos 139/445."
+      ]
+    },
+    "smb-vuln-ms10-054": {
+      "titulo": "SMB vulnerable a MS10-054",
+      "solucion": ["Instalar el parche MS10-054.", "Restringir el acceso al puerto 445."]
+    },
+    "smb-vuln-ms10-061": {
+      "titulo": "Spooler de impresión vulnerable a MS10-061",
+      "solucion": ["Instalar el parche MS10-061.", "Deshabilitar el servicio de cola de impresión si no se usa."]
+    },
+    "rdp-vuln-ms12-020": {
+      "titulo": "RDP vulnerable a MS12-020",
+      "solucion": ["Instalar el parche MS12-020.", "Habilitar NLA y restringir el puerto 3389."]
+    },
+    "ssl-heartbleed": {
+      "titulo": "Heartbleed",
+      "solucion": ["Actualizar OpenSSL.", "Reemitir certificados y cambiar credenciales."]
+    },
+    "ssl-poodle": {
+      "titulo": "POODLE",
+      "solucion": ["Deshabilitar SSLv3 y usar TLS 1.2 o superior."]
+    },
+    "ssl-dh-params": {
+      "titulo": "Parámetros Diffie-Hellman débiles",
+      "solucion": ["Generar parámetros DH de al menos 2048 bits.", "Deshabilitar suites de cifrado export/débiles."]
+    },
+    "http-slowloris-check": {
+      "titulo": "Vulnerable a Slowloris (DoS)",
+      "solucion": ["Configurar timeouts cortos y límite de conexiones por IP.", "Usar un proxy inverso o WAF."]
+    },
+    "http-vuln-cve2017-5638": {
+      "titulo": "Apache Struts RCE",
+      "solucion": ["Actualizar Apache Struts a una versión corregida."]
+    },
+    "http-csrf": {
+      "titulo": "Posible CSRF",
+      "solucion": ["Implementar tokens anti-CSRF en los formularios.", "Usar cookies con SameSite."]
+    },
+    "http-dombased-xss": {
+      "titulo": "Posible XSS basado en DOM",
+      "solucion": ["Validar y escapar toda entrada del usuario.", "Aplicar una política Content-Security-Policy."]
+    },
+    "http-stored-xss": {
+      "titulo": "Posible XSS almacenado",
+      "solucion": ["Sanitizar la entrada y escapar la salida.", "Aplicar Content-Security-Policy."]
+    },
+    "http-sql-injection": {
+      "titulo": "Posible inyección SQL",
+      "solucion": ["Usar consultas parametrizadas.", "Aplicar mínimo privilegio a la cuenta de base de datos."]
+    }
+  },
+  "servicios": {
+    "ftp": ["Reemplazar FTP por SFTP/FTPS.", "Deshabilitar el acceso anónimo si no es necesario."],
+    "telnet": ["Deshabilitar Telnet y usar SSH."],
+    "microsoft-ds": ["Restringir el puerto 445 por firewall.", "Deshabilitar SMBv1."],
+    "netbios-ssn": ["Restringir los puertos 137-139 por firewall.", "Deshabilitar NetBIOS sobre TCP/IP si no se usa."],
+    "ms-wbt-server": ["Habilitar NLA, usar contraseñas fuertes y limitar el acceso por VPN o firewall."],
+    "msrpc": ["Filtrar RPC (135 y puertos dinámicos) desde redes no confiables."],
+    "mysql": ["No exponer MySQL a la red; limitar por IP o usar túnel SSH."],
+    "ms-sql-s": ["No exponer SQL Server a la red; limitar por IP y usar contraseñas fuertes."],
+    "http": ["Mantener actualizado el servidor web.", "Agregar encabezados de seguridad y redirigir a HTTPS."],
+    "vnc": ["No exponer VNC; usar VPN o túnel SSH."]
+  },
+  "generales": [
+    "Aplicar todas las actualizaciones de seguridad del sistema operativo y de los servicios.",
+    "Cerrar los puertos que no se necesiten y aplicar el principio de mínimo privilegio en el firewall.",
+    "Si el sistema operativo ya no tiene soporte (por ejemplo Windows Server 2008), planear la migración a una versión vigente."
+  ]
+}

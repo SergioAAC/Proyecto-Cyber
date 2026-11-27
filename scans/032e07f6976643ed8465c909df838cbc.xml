@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.991 scan initiated Thu Nov 26 15:34:00 2026 as: /usr/lib/nmap/nmap -v -&#45;reason -Pn -n -sS -&#45;stats-every 5s -oX &quot;/home/kali/Downloads/SeguriFerch-Web (2)/scans/032e07f6976643ed8465c909df838cbc.xml&quot; -sV -p- -T5 -&#45;min-rate 50 -&#45;script=vuln 10.74.177.74 -->
+<nmaprun scanner="nmap" args="/usr/lib/nmap/nmap -v -&#45;reason -Pn -n -sS -&#45;stats-every 5s -oX &quot;/home/kali/Downloads/SeguriFerch-Web (2)/scans/032e07f6976643ed8465c909df838cbc.xml&quot; -sV -p- -T5 -&#45;min-rate 50 -&#45;script=vuln 10.74.177.74" start="1795725240" startstr="Thu Nov 26 15:34:00 2026" version="7.991" xmloutputversion="1.05">
+<scaninfo type="syn" protocol="tcp" numservices="65535" services="1-65535"/>
+<verbose level="1"/>
+<debugging level="0"/>
+<taskbegin task="NSE" time="1795725241"/>
+<taskprogress task="NSE" time="1795725241" percent="0.00"/>
+<taskprogress task="NSE" time="1795725245" percent="0.00"/>
+<taskprogress task="NSE" time="1795725250" percent="0.00"/>
+<taskend task="NSE" time="1795725251"/>
+<taskbegin task="NSE" time="1795725251"/>
+<taskend task="NSE" time="1795725251"/>
+<taskbegin task="SYN Stealth Scan" time="1795725251"/>
+<taskprogress task="SYN Stealth Scan" time="1795725255" percent="5.91" remaining="71" etc="1795725326"/>
+<taskprogress task="SYN Stealth Scan" time="1795725260" percent="6.24" remaining="66" etc="1795725326"/>
+<taskprogress task="SYN Stealth Scan" time="1795725265" percent="6.58" remaining="93" etc="1795725358"/>
+<taskprogress task="SYN Stealth Scan" time="1795725270" percent="6.91" remaining="121" etc="1795725391"/>
+<taskprogress task="SYN Stealth Scan" time="1795725275" percent="7.50" remaining="116" etc="1795725391"/>
+<taskprogress task="SYN Stealth Scan" time="1795725280" percent="8.69" remaining="149" etc="1795725429"/>
+<taskprogress task="SYN Stealth Scan" time="1795725285" percent="9.84" remaining="174" etc="1795725459"/>
+<taskprogress task="SYN Stealth Scan" time="1795725290" percent="10.15" remaining="169" etc="1795725459"/>
+<taskprogress task="SYN Stealth Scan" time="1795725295" percent="10.46" remaining="223" etc="1795725518"/>
+<taskprogress task="SYN Stealth Scan" time="1795725300" percent="11.10" remaining="218" etc="1795725518"/>
+<taskprogress task="SYN Stealth Scan" time="1795725305" percent="11.84" remaining="263" etc="1795725568"/>
+<taskprogress task="SYN Stealth Scan" time="1795725310" percent="12.38" remaining="313" etc="1795725623"/>
+<taskprogress task="SYN Stealth Scan" time="1795725315" percent="12.67" remaining="308" etc="1795725623"/>
+<taskprogress task="SYN Stealth Scan" time="1795725320" percent="13.27" remaining="372" etc="1795725692"/>
+<taskprogress task="SYN Stealth Scan" time="1795725325" percent="14.31" remaining="367" etc="1795725692"/>
+<taskprogress task="SYN Stealth Scan" time="1795725330" percent="15.35" remaining="367" etc="1795725697"/>
+<taskprogress task="SYN Stealth Scan" time="1795725335" percent="15.82" remaining="421" etc="1795725756"/>
+<taskprogress task="SYN Stealth Scan" time="1795725340" percent="16.50" remaining="416" etc="1795725756"/>
+<taskprogress task="SYN Stealth Scan" time="1795725345" percent="17.06" remaining="449" etc="1795725794"/>
+<taskprogress task="SYN Stealth Scan" time="1795725350" percent="17.79" remaining="444" etc="1795725794"/>
+<taskprogress task="SYN Stealth Scan" time="1795725355" percent="18.49" remaining="455" etc="1795725810"/>
+<taskprogress task="SYN Stealth Scan" time="1795725360" percent="18.89" remaining="511" etc="1795725871"/>
+<taskprogress task="SYN Stealth Scan" time="1795725365" percent="19.34" remaining="506" etc="1795725871"/>
+<taskprogress task="SYN Stealth Scan" time="1795725370" percent="19.69" remaining="564" etc="1795725934"/>
+<taskprogress task="SYN Stealth Scan" time="1795725375" percent="20.10" remaining="559" etc="1795725934"/>
+<taskprogress task="SYN Stealth Scan" time="1795725380" percent="20.35" remaining="630" etc="1795726010"/>
+<taskprogress task="SYN Stealth Scan" time="1795725385" percent="20.75" remaining="661" etc="1795726046"/>
+<taskprogress task="SYN Stealth Scan" time="1795725390" percent="20.99" remaining="656" etc="1795726046"/>
+<taskprogress task="SYN Stealth Scan" time="1795725395" percent="21.40" remaining="719" etc="1795726114"/>
+<taskprogress task="SYN Stealth Scan" time="1795725400" percent="21.63" remaining="810" etc="1795726210"/>
+<taskprogress task="SYN Stealth Scan" time="1795725405" percent="22.11" remaining="805" etc="1795726210"/>
+<taskprogress task="SYN Stealth Scan" time="1795725410" percent="22.48" remaining="783" etc="1795726193"/>
+<taskprogress task="SYN Stealth Scan" time="1795725415" percent="23.11" remaining="673" etc="1795726088"/>

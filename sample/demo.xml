@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<nmaprun scanner="nmap" args="demo" version="7.94"><host><status state="up"/><address addr="192.168.1.50" addrtype="ipv4"/><hostnames><hostname name="WIN2008-LAB" type="user"/></hostnames>
+<ports>
+<port protocol="tcp" portid="21"><state state="open" reason="syn-ack"/><service name="ftp" product="Microsoft ftpd"/></port>
+<port protocol="tcp" portid="135"><state state="open" reason="syn-ack"/><service name="msrpc" product="Microsoft Windows RPC"/></port>
+<port protocol="tcp" portid="139"><state state="open" reason="syn-ack"/><service name="netbios-ssn" product="Microsoft Windows netbios-ssn"/></port>
+<port protocol="tcp" portid="445"><state state="open" reason="syn-ack"/><service name="microsoft-ds" product="Windows Server 2008 R2 microsoft-ds"/></port>
+<port protocol="tcp" portid="3389"><state state="open" reason="syn-ack"/><service name="ms-wbt-server" product="Microsoft Terminal Services"/>
+<script id="rdp-vuln-ms12-020" output="&#10;  VULNERABLE:&#10;  MS12-020 Remote Desktop Protocol Denial Of Service Vulnerability&#10;    State: VULNERABLE&#10;    IDs:  CVE:CVE-2012-0152"/></port>
+</ports><os><osmatch name="Microsoft Windows Server 2008 R2" accuracy="95"/></os>
+<hostscript><script id="smb-vuln-ms17-010" output="&#10;  VULNERABLE:&#10;  Remote Code Execution vulnerability in Microsoft SMBv1 servers (ms17-010)&#10;    State: VULNERABLE&#10;    IDs:  CVE:CVE-2017-0143"/></hostscript>
+</host></nmaprun>
